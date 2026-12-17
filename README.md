@@ -175,11 +175,12 @@ A categorized directory of the Tempo payments-blockchain ecosystem, curated by [
 
 ## Bridges and interoperability
 
-7 entries.
+8 entries.
 
 | Project / entity | Description | Reported status |
 | --- | --- | --- |
 | [Across](https://across.to/) | Fast, capital-efficient cross-chain bridging. | `active` |
+| [Bitpont](https://www.bitpont.com/bridge/networks/evm-4217/) | Bridge quotes for Tempo assets, including pathUSD to USDC on Solana. | `active` |
 | [Bungee](https://bungee.exchange/) | Bridge aggregation by Socket. | `active` |
 | [LayerZero](https://layerzero.network/) | Omnichain messaging; rolling out TIP-20 support. | `active` |
 | [LI.FI](https://li.fi/) | Cross-chain bridge and DEX aggregation. | `active` |
