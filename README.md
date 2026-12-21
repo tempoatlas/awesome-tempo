@@ -207,6 +207,7 @@ A categorized directory of the Tempo payments-blockchain ecosystem, curated by [
 | [Commonware](https://commonware.xyz/) | The BFT infrastructure powering Tempo's consensus. | `active` |
 | [Tempo Foundry](https://github.com/tempoxyz/tempo-foundry) | A Foundry fork with Tempo payment features. | `active` |
 | [Tenderly](https://tenderly.co/) | Debugging, simulation, and node infrastructure. | `active` |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## Compliance and risk
 
