@@ -78,10 +78,11 @@ A categorized directory of the Tempo payments-blockchain ecosystem, curated by [
 
 ## Payments and fintech
 
-15 entries.
+16 entries.
 
 | Project / entity | Description | Reported status |
 | --- | --- | --- |
+| [402.shop](https://402.shop/) | Hosted digital products storefront and marketplace for people and AI agents on Tempo (MPP, OUSD). | `active` |
 | [Agant](https://agant.com/) | Institutional money access infrastructure. | `active` |
 | [Bridge](https://bridge.xyz/) | Stablecoin orchestration infrastructure, acquired by Stripe. | `active` |
 | [Conduit Pay](https://conduit.financial/) | Unified fiat and stablecoin payment API. | `active` |
